@@ -1,0 +1,6 @@
+{
+  "name": "Realistic Render",
+  "description": "Convert PDF mockups into 4K photorealistic images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
